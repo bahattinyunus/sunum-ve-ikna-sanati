@@ -9,6 +9,7 @@ Bu modül, teknik veya stratejik bir fikri yalnızca **"doğru"** olmaktan çık
 | Rehber | Odak Alanı | Ne Zaman Kullanılır? |
 | :--- | :--- | :--- |
 | [Logos, Ethos ve Pathos](./logos-ethos-pathos.md) | Aristoteles retoriği, Minto Piramit İlkesi ve Sparkline gerilimi | Sunum omurgasını ve mesaj hiyerarşisini kurarken |
+| [Hikâye Anlatımı ve 7 Kanca](./hikaye-anlatimi-ve-kancalar.md) | İlk 15 saniye için 7 kanca arketipi ve SCQA hikâye kurgusu | Açılışı çarpıcı kılmak ve akışı bağlamak için |
 | [Bilişsel İkna Prensipleri](./bilissel-ikna-prensipleri.md) | Cialdini ilkeleri, çıpalama, kayıptan kaçınma ve Feynman sadeleştirmesi | Karmaşık argümanları ikna edici cümlelere çevirirken |
 | [Ses, Tempo ve Beden Dili](./ses-tempo-ve-beden-dili.md) | 2 sn stratejik duraksama, tonlama, yazılı hazırlık ve prova protokolü | Sahneye, jüriye veya kamera karşısına çıkmadan önce |
 
