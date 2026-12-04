@@ -10,6 +10,7 @@ Pek çok kişi kusursuz bir sunum yapar ama ilk sert soruda savunmaya geçip ses
 | :--- | :--- | :--- |
 | [İtiraz Karşılama Matrisi](./itiraz-karsilama-matrisi.md) | En sık gelen 10 zorlu itiraz arketipi için psikoloji + örnek Türkçe cevaplar | Zorlu jüri, yatırımcı veya yönetici sorularına hazırlanırken |
 | [En Zor 5 Soru Hazırlık Şablonu](./en-zor-5-soru-hazirlik-sablonu.md) | Kırmızı Takım (Red-Teaming) çalışma formu, Yedek Slayt ve köprü cümleleri | Sunumdan 24 saat önce son savunma hattını kurarken |
+| [Kriz ve Hata Yönetimi](./kriz-ve-hata-yonetimi.md) | Demo çökmesi (10 sn kuralı), süre yarıya indiğinde akordeon ve zihin durması | Sahnede beklenmedik aksaklıklara karşı sigorta kurarken |
 
 ---
 

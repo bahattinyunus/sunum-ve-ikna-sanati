@@ -12,6 +12,7 @@ Bu modül, teknik veya stratejik bir fikri yalnızca **"doğru"** olmaktan çık
 | [Hikâye Anlatımı ve 7 Kanca](./hikaye-anlatimi-ve-kancalar.md) | İlk 15 saniye için 7 kanca arketipi ve SCQA hikâye kurgusu | Açılışı çarpıcı kılmak ve akışı bağlamak için |
 | [Bilişsel İkna Prensipleri](./bilissel-ikna-prensipleri.md) | Cialdini ilkeleri, çıpalama, kayıptan kaçınma ve Feynman sadeleştirmesi | Karmaşık argümanları ikna edici cümlelere çevirirken |
 | [Ses, Tempo ve Beden Dili](./ses-tempo-ve-beden-dili.md) | 2 sn stratejik duraksama, tonlama, yazılı hazırlık ve prova protokolü | Sahneye, jüriye veya kamera karşısına çıkmadan önce |
+| [Ekip ve Panel Sunumu](./ekip-ve-panel-sunumu.md) | Çok konuşmacılı rol dağılımı, köprü devri ve soru sahiplik haritası | 2+ kişilik ekip veya panel sunumlarına hazırlanırken |
 
 ---
 
