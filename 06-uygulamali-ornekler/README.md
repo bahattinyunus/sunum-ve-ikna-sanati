@@ -9,4 +9,5 @@ Bu modül, önceki beş modüldeki tüm ilkelerin (Logos/Ethos/Pathos, Kanca, BL
 | Rehber | Odak Alanı | Ne Zaman Kullanılır? |
 | :--- | :--- | :--- |
 | [Önce / Sonra Vaka İncelemeleri](./vaka-incelemeleri-once-sonra.md) | 2 tam sunum dönüşüm vakası (Teknik Jüri Projesi & B2B SaaS Pitch) | Kendi sunumunuzun nerede zayıf kaldığını görerek düzeltmek için |
+| [Örnek Yönetici Özeti (BLUF)](./ornek-yonetici-ozeti-bluf.md) | C-Level için Önce/Sonra karar notu ve seçenek karşılaştırma örneği | Üst yönetime 1 sayfalık karar dokümanı veya özet slayt hazırlarken |
 | [Örnek Teknik Sunum Destesi (Marp)](./ornek-teknik-sunum-destesi.md) | `---` slayt ayırıcılı, konuşmacı notlu 10 slaytlık hazır sunum kaynağı | Kopyalayıp doğrudan PDF/HTML/PPTX slayta çevirmek veya örnek almak için |

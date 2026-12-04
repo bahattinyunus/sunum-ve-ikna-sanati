@@ -12,6 +12,7 @@ Bu modül, karşınızdaki kitleye ve amaca göre doğrudan kopyalanıp uyarlana
 | **Girişim Sunumu (Pitch Deck)** | Yatırımcı, hızlandırma jürisi, ortak | Pazar fırsatını, çekişi (traction), iş modelini ve ekip gücünü satmak | [girisim-pitch-deck.md](./girisim-pitch-deck.md) |
 | **Strateji ve Yönetici Sunumu** | C-Level, direktörler, karar vericiler | Seçenekleri maliyet/risk/etki ekseninde kıyaslayıp hızlı karar aldırmak | [strateji-ve-yonetici-sunumu.md](./strateji-ve-yonetici-sunumu.md) |
 | **Müşteri ve B2B Satış Sunumu** | Kurumsal alıcı, müşteri adayı | Özellik yerine iş sonucu ve ölçülebilir ROI ile pilot onayı almak | [musteri-ve-satis-sunumu.md](./musteri-ve-satis-sunumu.md) |
+| **3 Dakikalık Hackathon / Demo Day** | Hackathon jürisi, hızlandırıcı sahnesi | 180 saniyede kanca, canlı demo ve kırılma noktasını vurmak | [hackathon-asansor-sunumu.md](./hackathon-asansor-sunumu.md) |
 | **Akademik ve Araştırma Sunumu** | Tez/konferans jürisi, AR-GE kurulu | Literatür boşluğunu, hipotezi, bulguları ve ablation kanıtını sunmak | [akademik-ve-arastirma-sunumu.md](./akademik-ve-arastirma-sunumu.md) |
 | **Hızlı Başlangıç Taslağı** | Tüm kitleler (boş şablon) | Kopyala-yapıştır ile 10 dakikalık sunum iskeletini hızla doldurmak | [hizli-baslangic-sablonu.md](./hizli-baslangic-sablonu.md) |
 
