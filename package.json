@@ -1,0 +1,11 @@
+{
+  "name": "sunum-ve-ikna-sanati-akademi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sunum ve İkna Sanatı — Kapsamlı İnteraktif Eğitim Akademisi",
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "preview": "node scripts/preview-server.mjs"
+  }
+}
